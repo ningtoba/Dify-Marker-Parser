@@ -17,9 +17,9 @@ A custom script for batch processing PDF and DOCX documents using the Marker lib
    pip install -r requirements.txt
    ```
 
-2. Ensure you have PyTorch installed (required by Marker):
+2. Ensure you have Marker installed:
    ```bash
-   pip install torch torchvision torchaudio
+   pip install marker-pdf[full]
    ```
 
 ## Usage
