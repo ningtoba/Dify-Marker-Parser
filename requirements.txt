@@ -1,0 +1,5 @@
+marker-pdf[full]>=1.5.0
+python-dotenv>=1.0.0
+pypdf>=3.0.0
+docx2pdf>=0.1.0
+docx2txt>=0.8
